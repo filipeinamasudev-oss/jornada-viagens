@@ -40,6 +40,50 @@ cores de textos */
     color: var(--text-secondary-color);
     }
 
+    .section-title h2 {
+    font-size: 28px;
+    font-weight: var(--title-weight);
+    margin: 0;
+    text-align: center;
+}
+
+body {
+    font-family: "Montserrat";
+    color: var(--text-primary-color)
+}
+
+.section-title hr {
+    width: 180px;
+    height: 4px;
+    background-color: var(--secondary-color);
+    border: none;
+    margin: 16px auto 32px;
+}
+
+.button {
+    width: 280pxx;
+    height: 64px;
+    color: var(--text-secondary-color);
+    font-weight: var(--title-weight);
+    font-size: 20px;
+    background-color: var(--secondary-color);
+    border-radius: 16px;
+    display: inline-block;
+    
+}
+
+@media screen and (min-width: 768px) { 
+    .section-title h2{
+        font-size: 32px;
+    }
+}
+
+@media screen and (min-width: 1024px) { 
+   .button:hover{
+        background-color: var(--primary-color);
+   }
+    
+
 /* CSS RESET */
 body,img, h1, p, fieldset, input, button, textarea, select {
     margin: 0;
@@ -54,3 +98,4 @@ body,img, h1, p, fieldset, input, button, textarea, select {
 body{
     font-family:"Montserrat";
 }
+
